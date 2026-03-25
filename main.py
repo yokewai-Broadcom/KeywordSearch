@@ -2,8 +2,10 @@ import os
 
 # === SETTINGS ===
 # folder_path = r"C:\\Users\\yf881634\\Desktop\\Local_BO_Tests"  # <-- change this to your folder
-folder_path = r"V:\\Validation"
-keyword = "PT5223008548"             # <-- change this to your keyword
+folder_path = r"S:\COQ_CCOQ"
+source_submission_path = r"\\wsdsgsvc03.sgn.broadcom.net\CM_RAW_FILES\INARI\COQ_CCOQ_SUBMISSION\STAGE"
+source_validation_path = r"\\wsdsgsvc03.sgn.broadcom.net\CM_RAW_FILES\INARI\COQ_CCOQ_VALIDATION\STAGE"
+keyword = "PT5421407717"             # <-- change this to your keyword
 
 # Make keyword lowercase for case-insensitive match
 keyword_lower = keyword.lower()
